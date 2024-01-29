@@ -90,3 +90,17 @@ This memo describes the syntax and operation of the Real Time Messaging Protocol
 > Action Message Format (AMF):  A compact binary format that is used to serialize ActionScript object graphs.  AMF has two versions: AMF 0 [AMF0] and AMF 3 [AMF3].
 
 `ActionScript 객체 그래프를 직렬화하기 위해 사용되는 간결한 이진 형식으로, AMF에는 AMF 0 [AMF0] 및 AMF 3 [AMF3] 두 가지 버전이 있습니다.`
+
+# 4. Byte Order, Alignment, and Time Format
+
+> All integer fields are carried in network byte order, byte zero is the first byte shown, and bit zero is the most significant bit in a word or field.  This byte order is commonly known as big-endian. The transmission order is described in detail in Internet Protocol [RFC0791]. Unless otherwise noted, numeric constants in this document are in decimal (base 10).
+
+`모든 정수 필드는 네트워크 바이트 순서로 전달되며, 바이트 0이 표시된 첫 번째 바이트이고, 비트 0은 워드나 필드에서 가장 중요한 비트입니다. 이 바이트 순서는 일반적으로 빅엔디안(big-endian)이라고 알려져 있습니다. 전송 순서는 Internet Protocol [RFC0791]에서 자세히 설명되어 있습니다. 이 문서의 숫자 상수는 그렇게 명시되지 않은 한 10진법(베이스 10)으로 가정됩니다.`
+
+> Except as otherwise specified, all data in RTMP is byte-aligned; for example, a 16-bit field may be at an odd byte offset.  Where padding is indicated, padding bytes SHOULD have the value zero. 
+
+`다른 지정이 없는 한, RTMP의 모든 데이터는 바이트 정렬됩니다. 예를 들어, 16비트 필드는 홀수 바이트 오프셋에 있을 수 있습니다. 여기서 패딩이 표시된 경우, 패딩 바이트는 0의 값을 가져야 합니다.`
+
+> Timestamps in RTMP are given as an integer number of milliseconds relative to an unspecified epoch.  Typically, each stream will start with a timestamp of 0, but this is not required, as long as the two endpoints agree on the epoch.  Note that this means that any synchronization across multiple streams (especially from separate hosts) requires some additional mechanism outside of RTMP.
+
+`RTMP의 타임스탬프는 명시되지 않은 기준에 대한 밀리초 단위의 정수로 제공됩니다. 일반적으로 각 스트림은 타임스탬프 0으로 시작하지만, 두 엔드포인트가 기준에 동의하는 한 이는 필수가 아닙니다. 이것은 다중 스트림 간의 동기화(특히 별도의 호스트에서)가 RTMP 외부의 몇 가지 추가 메커니즘을 필요로 한다는 것을 의미합니다.`
