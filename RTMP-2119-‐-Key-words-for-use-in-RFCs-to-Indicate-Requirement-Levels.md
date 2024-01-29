@@ -1,4 +1,5 @@
-# Key words for use in RFCs to Indicate Requirement Levels (RFC에서 요구 수준을 나타내는 데 사용되는 키워드)
+# Key words for use in RFCs to Indicate Requirement Levels 
+RFC에서 요구 수준을 나타내는 데 사용되는 키워드
 
 * https://datatracker.ietf.org/doc/html/rfc2119#section-8
 
@@ -9,13 +10,13 @@ BCP: 14                                                       March 1997
 Category: Best Current Practice
 ```
 
-## Status of this Memo 
+# Status of this Memo 
 
 > This document specifies an Internet Best Current Practices for the Internet Community, and requests discussion and suggestions for improvements.  Distribution of this memo is unlimited.
 
 `이 문서는 인터넷 커뮤니티를 위한 최고의 현재 사례를 지정하고 있으며, 향후 개선을 위한 토론과 제안을 요청합니다. 이 메모의 배포는 무제한입니다.`
 
-## Abstract
+# Abstract
 
 > In many standards track documents several words are used to signify the requirements in the specification. These words are often capitalized.  This document defines these words as they should be interpreted in IETF documents.  Authors who follow these guidelines should incorporate this phrase near the beginning of their document:
 
