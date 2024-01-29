@@ -33,21 +33,21 @@ Category: Best Current Practice
 
 > **1. MUST** This word, or the terms "**REQUIRED**" or "**SHALL**", mean that the definition is an absolute requirement of the specification.
 
-`이 단어나 "**REQUIRED**" 또는 "**SHALL**"이라는 용어는 해당 정의가 명세의 절대적인 요구 사항임을 의미합니다`
+`이 단어나 "REQUIRED" 또는 "SHALL"이라는 용어는 해당 정의가 명세의 절대적인 요구 사항임을 의미합니다`
 
 > **2. MUST NOT** This phrase, or the phrase "SHALL NOT", mean that the definition is an absolute prohibition of the specification.
 
 `이 구문이나 "SHALL NOT" 구문은 해당 정의가 명세의 절대적인 금지 사항임을 의미합니다.`
 
-> **3. SHOULD** This word, or the adjective "RECOMMENDED", mean that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.
+> **3. SHOULD** This word, or the adjective "**RECOMMENDED**", mean that there may exist valid reasons in particular circumstances to ignore a particular item, but the full implications must be understood and carefully weighed before choosing a different course.
 
 `이 단어나 형용사 "RECOMMENDED"는 특정 상황에서 특정 항목을 무시할 수 있는 유효한 이유가 있을 수 있지만, 다른 방향을 선택하기 전에 전체적인 영향을 이해하고 신중히 고려해야 함을 의미합니다.`
 
-> **4. SHOULD NOT** This phrase, or the phrase "NOT RECOMMENDED" mean that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.
+> **4. SHOULD NOT** This phrase, or the phrase "**NOT RECOMMENDED**" mean that there may exist valid reasons in particular circumstances when the particular behavior is acceptable or even useful, but the full implications should be understood and the case carefully weighed before implementing any behavior described with this label.
 
 `이 구문이나 "NOT RECOMMENDED" 구문은 특정 상황에서 특정 행동이 허용되거나 심지어 유용할 수 있는 유효한 이유가 있을 수 있지만, 전체적인 영향을 이해하고 해당 레이블이 지정된 행동을 구현하기 전에 사례를 신중히 고려해야 함을 의미합니다.`
 
-> **5. MAY** This word, or the adjective "OPTIONAL", mean that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item. An implementation which does not include a particular option MUST be prepared to interoperate with another implementation which does include the option, though perhaps with reduced functionality. In the same vein an implementation which does include a particular option MUST be prepared to interoperate with another implementation which does not include the option (except, of course, for the feature the option provides.)
+> **5. MAY** This word, or the adjective "**OPTIONAL**", mean that an item is truly optional. One vendor may choose to include the item because a particular marketplace requires it or because the vendor feels that it enhances the product while another vendor may omit the same item. An implementation which does not include a particular option MUST be prepared to interoperate with another implementation which does include the option, though perhaps with reduced functionality. In the same vein an implementation which does include a particular option **MUST** be prepared to interoperate with another implementation which does not include the option (except, of course, for the feature the option provides.)
 
 `이 단어나 형용사 "OPTIONAL"은 항목이 실제로 선택 사항임을 의미합니다. 특정 시장에서 필요하거나 제품을 향상시킨다고 판단되어 특정 업체가 해당 항목을 포함하기를 선택할 수 있으며, 다른 업체는 동일한 항목을 생략할 수 있습니다. 특정 옵션을 포함하지 않는 구현은 해당 옵션을 포함한 다른 구현과 상호 운용할 수 있어야 하지만 기능이 줄어들 수 있습니다. 마찬가지로, 특정 옵션을 포함한 구현은 해당 옵션을 포함하지 않은 다른 구현과도 상호 운용할 수 있어야 합니다(물론, 옵션이 제공하는 기능을 제외하고).`
 
@@ -55,7 +55,7 @@ Category: Best Current Practice
 
 ` 이 메모에서 정의된 유형의 명령형은 주의해서 그리고 삼가며 사용되어야 합니다. 특히 상호 운용성이 필요하거나 잠재적으로 해를 끼칠 수 있는 행동을 제한하는 경우에만 사용되어야 합니다(예: 재전송 제한). 예를 들어, 이러한 명령형은 상호 운용성을 위해 필요하지 않은 경우에는 구현자에게 특정 방법을 강요하려고 사용해서는 안 됩니다.` 
 
-> **7. Security Considerations**  These terms are frequently used to specify behavior with security implications.  The effects on security of not implementing a **MUST** or **SHOULD**, or doing something the specification says **MUST NOT** or **SHOULD NOT **be done may be very subtle. Document authors should take the time to elaborate the security implications of not following recommendations or requirements as most implementors will not have had the benefit of the experience and discussion that produced the specification.
+> **7. Security Considerations**  These terms are frequently used to specify behavior with security implications.  The effects on security of not implementing a **MUST** or **SHOULD**, or doing something the specification says **MUST NOT** or **SHOULD NOT** be done may be very subtle. Document authors should take the time to elaborate the security implications of not following recommendations or requirements as most implementors will not have had the benefit of the experience and discussion that produced the specification.
 
 `이 용어들은 보안 영향을 가진 행동을 지정하는 데 자주 사용됩니다. MUST 또는 SHOULD를 구현하지 않거나 명세서에서 MUST NOT 또는 SHOULD NOT로 명시한 동작을 수행하지 않는 경우의 보안 영향은 매우 미묘할 수 있습니다. 문서 작성자는 권장 사항이나 요구 사항을 따르지 않을 때의 보안 영향을 자세히 설명하는 데 시간을 할애해야 합니다. 대부분의 구현자는 명세서를 작성한 경험과 토론의 혜택을 받지 못했을 것이므로요.`
 
