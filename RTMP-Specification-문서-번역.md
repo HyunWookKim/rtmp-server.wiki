@@ -108,3 +108,7 @@ This memo describes the syntax and operation of the Real Time Messaging Protocol
 > Because timestamps are 32 bits long, they roll over every 49 days, 17 hours, 2 minutes and 47.296 seconds.  Because streams are allowed to run continuously, potentially for years on end, an RTMP application SHOULD use serial number arithmetic [RFC1982] when processing timestamps, and SHOULD be capable of handling wraparound. For example, an application assumes that all adjacent timestamps are within 2^31 - 1 milliseconds of each other, so 10000 comes after 4000000000, and 3000000000 comes before 4000000000.`
 
 `32비트 길이의 타임스탬프이기 때문에 타임스탬프는 49일, 17시간, 2분, 47.296초마다 롤오버됩니다. 스트림이 연속적으로 실행되도록 허용되므로, 잠재적으로 몇 년에 걸쳐 RTMP 응용 프로그램은 타임스탬프 처리 시 일련 번호 산술 [RFC1982]을 사용해야 하며, 롤오버 처리를 수행할 수 있어야 합니다. 예를 들어, 응용 프로그램은 모든 인접한 타임스탬프가 서로 2^31 - 1 밀리초 이내에 있을 것으로 가정하므로 10000은 4000000000 뒤에 오며, 3000000000은 4000000000 앞에 옵니다.`
+
+> Timestamp deltas are also specified as an unsigned integer number of milliseconds, relative to the previous timestamp.  Timestamp deltas may be either 24 or 32 bits long. 
+
+`타임스탬프 델타는 또한 이전 타임스탬프와 상대적인 밀리초의 부호 없는 정수로 지정됩니다. 타임스탬프 델타는 24 또는 32비트일 수 있습니다.`
