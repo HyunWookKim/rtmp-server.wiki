@@ -22,3 +22,8 @@ This memo describes the syntax and operation of the Real Time Messaging Protocol
     * **MAY (or OPTIONAL)**: 선택 사항을 나타냅니다. 이 키워드가 사용된 경우 선택 사항으로 간주됩니다.
   * 이 키워드들은 표준화된 방식으로 문서를 작성하여 표준화된 의사소통과 상호 운용성을 촉진하기 위해 사용됩니다. 이 RFC는 IETF 문서에서 일관된 용어 사용을 촉진하여 오해나 모호성을 방지하고, 각 용어가 어떻게 해석되어야 하는지에 대한 일반적인 가이드라인을 제공합니다.
 
+# 2. Contibutors
+
+>  Rajesh Mallipeddi, formerly of Adobe Systems, was the original editor of this specification, and provided most of its original text. Mohit Srivastava of Adobe Systems contributed to the development of this specification.
+
+`Rajesh Mallipeddi는 Adobe Systems의 이전 구성원으로, 이 명세서의 원래 편집자이며 대부분의 초기 텍스트를 제공했습니다. Adobe Systems의 Mohit Srivastava는 이 명세서의 개발에 기여했습니다.`
