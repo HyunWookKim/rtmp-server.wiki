@@ -23,7 +23,7 @@ Category: Best Current Practice
 
 > The key words "**MUST**", "**MUST NOT**", "**REQUIRED**", "**SHALL**", "**SHALL NOT**", "**SHOULD**", "**SHOULD NOT**", "**RECOMMENDED**", "**MAY**", and "**OPTIONAL**" in this document are to be interpreted as described in RFC 2119.
 
-`이 문서에서 사용된 "**MUST**", "**MUST NOT**", "**REQUIRED**", "**SHALL**", "**SHALL NOT**", "**SHOULD**", "**SHOULD NOT**", "**RECOMMENDED**", "**MAY**", 그리고 "**OPTIONAL**"이라는 키워드는 **RFC 2119**에서 설명된 대로 해석되어야 합니다.`
+`이 문서에서 사용된 "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", 그리고 "OPTIONAL"이라는 키워드는 RFC 2119에서 설명된 대로 해석되어야 합니다.`
 
 > Note that the force of these words is modified by the requirement level of the document in which they are used.
 
