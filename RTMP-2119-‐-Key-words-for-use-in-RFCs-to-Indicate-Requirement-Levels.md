@@ -1,5 +1,12 @@
 # Key words for use in RFCs to Indicate Requirement Levels (RFC에서 요구 수준을 나타내는 데 사용되는 키워드)
 
+* https://datatracker.ietf.org/doc/html/rfc2119#section-8
+
+Network Working Group                                         S. Bradner
+Request for Comments: 2119                            Harvard University
+BCP: 14                                                       March 1997
+Category: Best Current Practice
+
 ## Status of this Memo 
 
 > This document specifies an Internet Best Current Practices for the Internet Community, and requests discussion and suggestions for improvements.  Distribution of this memo is unlimited.
