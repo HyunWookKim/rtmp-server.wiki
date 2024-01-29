@@ -50,8 +50,17 @@
 
 `이 용어들은 보안 영향을 가진 행동을 지정하는 데 자주 사용됩니다. MUST 또는 SHOULD를 구현하지 않거나 명세서에서 MUST NOT 또는 SHOULD NOT로 명시한 동작을 수행하지 않는 경우의 보안 영향은 매우 미묘할 수 있습니다. 문서 작성자는 권장 사항이나 요구 사항을 따르지 않을 때의 보안 영향을 자세히 설명하는 데 시간을 할애해야 합니다. 대부분의 구현자는 명세서를 작성한 경험과 토론의 혜택을 받지 못했을 것이므로요.`
 
-> **8. Acknowledgments** The definitions of these terms are an amalgam of definitions taken
-   from a number of RFCs.  In addition, suggestions have been
-   incorporated from a number of people including Robert Ullmann, Thomas
-   Narten, Neal McBurnett, and Robert Elz.
+> **8. Acknowledgments** The definitions of these terms are an amalgam of definitions taken from a number of RFCs.  In addition, suggestions have been incorporated from a number of people including Robert Ullmann, Thomas Narten, Neal McBurnett, and Robert Elz.
 
+` 이러한 용어의 정의는 여러 RFC에서 가져온 정의들의 융합입니다. 또한, Robert Ullmann, Thomas Narten, Neal McBurnett, 그리고 Robert Elz를 비롯한 여러 사람들의 제안이 통합되었습니다.`
+
+>**[9](https://datatracker.ietf.org/doc/html/rfc2119#section-9). Author's Address**
+
+      Scott Bradner
+      Harvard University
+      1350 Mass. Ave.
+      Cambridge, MA 02138
+
+      phone - +1 617 495 3864
+
+      email - sob@harvard.edu
