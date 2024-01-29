@@ -21,9 +21,9 @@ Category: Best Current Practice
 
 `많은 표준 트랙 문서에서 명세의 요구 사항을 나타내기 위해 여러 단어가 사용됩니다. 이러한 단어들은 종종 대문자로 표시됩니다. 이 문서에서는 이러한 단어들을 IETF 문서에서 어떻게 해석해야 하는지 정의합니다. 이 지침을 따르는 저자들은 자신의 문서의 초반에 다음 구절을 포함해야 합니다:`
 
-> The key words "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", and "OPTIONAL" in this document are to be interpreted as described in RFC 2119.
+> The key words "**MUST**", "**MUST NOT**", "**REQUIRED**", "**SHALL**", "**SHALL NOT**", "**SHOULD**", "**SHOULD NOT**", "**RECOMMENDED**", "**MAY**", and "**OPTIONAL**" in this document are to be interpreted as described in RFC 2119.
 
-`이 문서에서 사용된 "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "MAY", 그리고 "OPTIONAL"이라는 키워드는 RFC 2119에서 설명된 대로 해석되어야 합니다.`
+`이 문서에서 사용된 "**MUST**", "**MUST NOT**", "**REQUIRED**", "**SHALL**", "**SHALL NOT**", "**SHOULD**", "**SHOULD NOT**", "**RECOMMENDED**", "**MAY**", 그리고 "**OPTIONAL**"이라는 키워드는 **RFC 2119**에서 설명된 대로 해석되어야 합니다.`
 
 > Note that the force of these words is modified by the requirement level of the document in which they are used.
 
@@ -31,9 +31,9 @@ Category: Best Current Practice
 
 ---
 
-> **1. MUST** This word, or the terms "REQUIRED" or "SHALL", mean that the definition is an absolute requirement of the specification.
+> **1. MUST** This word, or the terms "**REQUIRED**" or "**SHALL**", mean that the definition is an absolute requirement of the specification.
 
-`이 단어나 "REQUIRED" 또는 "SHALL"이라는 용어는 해당 정의가 명세의 절대적인 요구 사항임을 의미합니다`
+`이 단어나 "**REQUIRED**" 또는 "**SHALL**"이라는 용어는 해당 정의가 명세의 절대적인 요구 사항임을 의미합니다`
 
 > **2. MUST NOT** This phrase, or the phrase "SHALL NOT", mean that the definition is an absolute prohibition of the specification.
 
