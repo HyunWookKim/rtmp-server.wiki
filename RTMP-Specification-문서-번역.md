@@ -13,11 +13,12 @@ This memo describes the syntax and operation of the Real Time Messaging Protocol
 `이 메모에서 사용된 "MUST", "MUST NOT", "REQUIRED", "SHALL", "SHALL NOT", "SHOULD", "SHOULD NOT", "RECOMMENDED", "NOT RECOMMENDED", "MAY", 그리고 "OPTIONAL"이라는 주요 용어는 [RFC2119]에 설명된 대로 해석되어야 합니다.` 
 
 * [RFC2119](https://datatracker.ietf.org/doc/html/rfc2119)
+  * 다음은 CHAT GPT의 설명
   * RFC 2119는 "Key words for use in RFCs to Indicate Requirement Levels"라는 제목의 문서로, IETF (Internet Engineering Task Force)에서 작성된 문서들에서 사용되는 용어에 대한 표준화된 해석을 제공합니다. 이 문서에서 정의된 키워드는 주로 요구 사항의 정도를 나타냅니다. 아래는 주요 키워드에 대한 설명입니다:
-    * MUST (or REQUIRED): 절대적으로 필요한 조건을 나타냅니다.
-    * MUST NOT (or SHALL NOT): 절대적으로 금지되어야 하는 조건을 나타냅니다.
-    * SHOULD (or RECOMMENDED): 권장되는 조건을 나타냅니다. 특별한 상황에서 무시할 수 있는 경우도 있지만, 신중한 고려가 필요합니다.
-    * SHOULD NOT (or NOT RECOMMENDED): 피하는 것이 권장되는 조건을 나타냅니다. 특별한 상황에서 허용될 수 있지만, 주의가 필요합니다.
-    * MAY (or OPTIONAL): 선택 사항을 나타냅니다. 이 키워드가 사용된 경우 선택 사항으로 간주됩니다.
+    * **MUST (or REQUIRED)**: 절대적으로 필요한 조건을 나타냅니다.
+    * **MUST NOT (or SHALL NOT)**: 절대적으로 금지되어야 하는 조건을 나타냅니다.
+    * **SHOULD (or RECOMMENDED)**: 권장되는 조건을 나타냅니다. 특별한 상황에서 무시할 수 있는 경우도 있지만, 신중한 고려가 필요합니다.
+    * **SHOULD NOT (or NOT RECOMMENDED)**: 피하는 것이 권장되는 조건을 나타냅니다. 특별한 상황에서 허용될 수 있지만, 주의가 필요합니다.
+    * ** MAY (or OPTIONAL)**: 선택 사항을 나타냅니다. 이 키워드가 사용된 경우 선택 사항으로 간주됩니다.
   * 이 키워드들은 표준화된 방식으로 문서를 작성하여 표준화된 의사소통과 상호 운용성을 촉진하기 위해 사용됩니다. 이 RFC는 IETF 문서에서 일관된 용어 사용을 촉진하여 오해나 모호성을 방지하고, 각 용어가 어떻게 해석되어야 하는지에 대한 일반적인 가이드라인을 제공합니다.
 
