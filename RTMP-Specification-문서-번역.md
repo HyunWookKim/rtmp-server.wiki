@@ -104,3 +104,7 @@ This memo describes the syntax and operation of the Real Time Messaging Protocol
 > Timestamps in RTMP are given as an integer number of milliseconds relative to an unspecified epoch.  Typically, each stream will start with a timestamp of 0, but this is not required, as long as the two endpoints agree on the epoch.  Note that this means that any synchronization across multiple streams (especially from separate hosts) requires some additional mechanism outside of RTMP.
 
 `RTMP의 타임스탬프는 명시되지 않은 기준에 대한 밀리초 단위의 정수로 제공됩니다. 일반적으로 각 스트림은 타임스탬프 0으로 시작하지만, 두 엔드포인트가 기준에 동의하는 한 이는 필수가 아닙니다. 이것은 다중 스트림 간의 동기화(특히 별도의 호스트에서)가 RTMP 외부의 몇 가지 추가 메커니즘을 필요로 한다는 것을 의미합니다.`
+
+> Because timestamps are 32 bits long, they roll over every 49 days, 17 hours, 2 minutes and 47.296 seconds.  Because streams are allowed to run continuously, potentially for years on end, an RTMP application SHOULD use serial number arithmetic [RFC1982] when processing timestamps, and SHOULD be capable of handling wraparound. For example, an application assumes that all adjacent timestamps are within 2^31 - 1 milliseconds of each other, so 10000 comes after 4000000000, and 3000000000 comes before 4000000000.`
+
+`32비트 길이의 타임스탬프이기 때문에 타임스탬프는 49일, 17시간, 2분, 47.296초마다 롤오버됩니다. 스트림이 연속적으로 실행되도록 허용되므로, 잠재적으로 몇 년에 걸쳐 RTMP 응용 프로그램은 타임스탬프 처리 시 일련 번호 산술 [RFC1982]을 사용해야 하며, 롤오버 처리를 수행할 수 있어야 합니다. 예를 들어, 응용 프로그램은 모든 인접한 타임스탬프가 서로 2^31 - 1 밀리초 이내에 있을 것으로 가정하므로 10000은 4000000000 뒤에 오며, 3000000000은 4000000000 앞에 옵니다.`
